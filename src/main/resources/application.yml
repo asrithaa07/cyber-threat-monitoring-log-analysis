@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cyber-threat-monitor
+  elasticsearch:
+    uris: http://localhost:9200
+    connection-timeout: 5s
+    socket-timeout: 30s
+
+logging:
+  level:
+    root: INFO
+    com.cyber.monitor: DEBUG
